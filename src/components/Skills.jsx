@@ -6,14 +6,18 @@ const skills = [
   { name: "CSS3", icon: "fab fa-css3-alt", color: "#264de4" },
   { name: "Bootstrap 5", icon: "fab fa-bootstrap", color: "#563d7c" },
   { name: "JavaScript", icon: "fab fa-js-square", color: "#f7df1e" },
+  { name: "jQuery", icon: "fab fa-js", color: "#0769ad" },  // jQuery added
   { name: "React JS", icon: "fab fa-react", color: "#61DBFB" },
   { name: "Redux", icon: "fas fa-sync-alt", color: "#764abc" },
   { name: "Next JS", icon: "fas fa-forward", color: "white" },
   { name: "Node JS", icon: "fab fa-node-js", color: "#68A063" },
+  { name: "Express JS", icon: "fas fa-server", color: "#9e5252ff" },
+  { name: "MongoDB", icon: "fas fa-database", color: "#4DB33D" },
   { name: "Git", icon: "fab fa-git-alt", color: "#F1502F" },
   { name: "GitHub", icon: "fab fa-github", color: "#333" },
   { name: "VS Code", icon: "fas fa-code", color: "#007ACC" },
 ];
+
 
 const SkillBox = ({ skill, index, hovered, setHovered }) => {
   const ref = useRef();
