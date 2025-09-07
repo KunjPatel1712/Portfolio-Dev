@@ -6,7 +6,8 @@ const HeroSection = () => {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    setTimeout(() => setVisible(true), 300);
+    const timer = setTimeout(() => setVisible(true), 300);
+    return () => clearTimeout(timer);
   }, []);
 
   return (
@@ -64,22 +65,24 @@ const HeroSection = () => {
               color: "#bdbdbd",
             }}
           >
-            Frontend Developer
+            Full Stack Web Developer
           </h2>
 
+          {/* Responsive, left-margin-free paragraph */}
           <p
-            style={{
-              maxWidth: "520px",
-              margin: "0 auto 24px auto",
-              fontSize: "clamp(0.9rem, 2vw, 1.1rem)",
-              lineHeight: 1.7,
-              color: "#e0e0e0",
-            }}
-          >
-            I build clean, modern, and user-focused web applications. With a
-            passion for design and code, I turn ideas into interactive
-            experiences.
-          </p>
+  className="mx-auto text-center text-md-start"
+  style={{
+    maxWidth: "520px",
+    margin: "1rem 0",
+    fontSize: "clamp(0.9rem, 2vw, 1.1rem)",
+    lineHeight: 1.7,
+    color: "#e0e0e0",
+  }}
+>
+  I build clean, modern, and user-focused web applications. With a
+  passion for design and code, I turn ideas into interactive
+  experiences.
+</p>
 
           <div
             className="d-flex flex-wrap justify-content-center justify-content-md-start"

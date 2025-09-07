@@ -113,15 +113,13 @@ const Contactpage = () => {
               </div>
 
               <div style={{ display: "flex", gap: 20, marginTop: 25 }}>
-                <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noreferrer" style={{ color: "#62d6ff" }}>
+                <a href="https://www.linkedin.com/in/kunj-patel-38671b313/" target="_blank" rel="noreferrer" style={{ color: "#62d6ff" }}>
                   <FaLinkedin size={28} />
                 </a>
-                <a href="https://github.com/yourusername" target="_blank" rel="noreferrer" style={{ color: "#62d6ff" }}>
+                <a href="https://github.com/KunjPatel1712" target="_blank" rel="noreferrer" style={{ color: "#62d6ff" }}>
                   <FaGithub size={28} />
                 </a>
-                <a href="https://twitter.com/yourhandle" target="_blank" rel="noreferrer" style={{ color: "#62d6ff" }}>
-                  <FaTwitter size={28} />
-                </a>
+               
               </div>
             </Card.Body>
           </Card>

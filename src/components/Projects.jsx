@@ -8,6 +8,7 @@ import "../App.css";
 
 import meesh from "../assets/meesho.png";
 import panta from "../assets/panta.png";
+import tech from "../assets/tech.png";
 
 const projects = [
   {
@@ -28,8 +29,8 @@ const projects = [
   },
   {
     title: "Tech Stack Next.js",
-    description: "A real-time weather app using Next.js and WeatherAPI.",
-    image: "https://via.placeholder.com/300x200?text=Weather",
+    description: "Developed a responsive web app with Next.js and Bootstrap. Implemented client-side CRUD operations, dynamic routing, and a mobile-friendly layout using Bootstrap’s grid system.",
+    image: tech,
     link: "#",
     github: "https://github.com/your-username/tech-stack-nextjs",
   },

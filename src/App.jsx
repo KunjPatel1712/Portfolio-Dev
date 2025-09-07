@@ -10,6 +10,7 @@ import Skills from './components/Skills';
 import ProjectSlider from './components/Projects';
 import Contactpage from './components/Contact';
 import Footer from './components/Footer';
+import AboutSection from './components/About';
 
 
 
@@ -22,7 +23,10 @@ const App = () => {
       <section id="home" className="section">
         <HeroSection />
       </section>
-
+      <section id="home" className="section">
+        < AboutSection/>
+      </section>
+      
 
       
      <section id="skills" className="section">
